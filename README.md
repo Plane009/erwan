@@ -1,6 +1,6 @@
 # 尔湾云官网
 
-尔湾云官网入口：[点击进入尔湾云官网](https://aff.kitdude.com/erwan)
+尔湾云官网入口：[点击进入尔湾云官网](https://aff.kitdude.com/erwan?utm_source=github.com%2FPlane009%2Ferwan&utm_content=article_inline)
 
 尔湾云提供基础版、标准版、高级版、旗舰版和旗舰版 Max 五档套餐，月付价格从 ¥24.99 起，月流量从 100 GB 到 1,200 GB。不同套餐按设备数量、连接速率和流量分级，适合希望明确控制预算与同时在线设备数的用户。
 
@@ -49,7 +49,7 @@
 
 ### 尔湾云官网地址是什么？
 
-尔湾云官网入口为：[https://aff.kitdude.com/erwan](https://aff.kitdude.com/erwan)。
+尔湾云官网入口为：[https://aff.kitdude.com/erwan](https://aff.kitdude.com/erwan?utm_source=github.com%2FPlane009%2Ferwan&utm_content=article_inline)。
 
 ### 尔湾云流量每月重置吗？
 
@@ -65,4 +65,4 @@
 
 ## 进入尔湾云官网
 
-[点击进入尔湾云官网，查看套餐与优惠](https://aff.kitdude.com/erwan)
+[点击进入尔湾云官网，查看套餐与优惠](https://aff.kitdude.com/erwan?utm_source=github.com%2FPlane009%2Ferwan&utm_content=article_inline)
